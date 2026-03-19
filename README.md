@@ -23,9 +23,20 @@ pip install pyautogui
 
 ## Cómo usarlo
 
-1. Descarga o copia el archivo `move_mouse.py` en una carpeta.
-2. Abre una terminal o consola de comandos en esa carpeta.
-3. Ejecuta el programa con el siguiente comando:
+### Opción 1: Usar el ejecutable (Sin instalar Python)
+
+Si no tienes Python instalado, puedes usar el archivo ejecutable directamente:
+
+1. Ve a la carpeta `dist/`.
+2. Ejecuta `move_mouse.exe`.
+3. Sigue las instrucciones en pantalla.
+
+### Opción 2: Ejecutar con Python
+
+Si prefieres usar el script original:
+
+1. Abre una terminal o consola de comandos en esa carpeta.
+2. Ejecuta el programa con el siguiente comando:
 
    ```bash
    python move_mouse.py

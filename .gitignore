@@ -17,3 +17,9 @@ coverage.xml
 *,cover
 .hypothesis/
 .pytest_cache/
+
+# PyInstaller
+build/
+dist/
+*.spec
+.venv/
